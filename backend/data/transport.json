@@ -1,0 +1,174 @@
+[
+  {
+    "city": "Bangalore",
+    "modes": [
+      {
+        "mode": "Metro",
+        "lines": ["Purple Line", "Green Line", "Yellow Line (under construction)"],
+        "avg_cost_per_km": 2.5,
+        "reliability": "high",
+        "coverage": "Central and South Bangalore"
+      },
+      {
+        "mode": "BMTC Bus",
+        "avg_cost_per_km": 1.0,
+        "reliability": "medium",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Auto Rickshaw",
+        "avg_cost_per_km": 15,
+        "reliability": "high",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Cab (Ola/Uber)",
+        "avg_cost_per_km": 12,
+        "reliability": "high",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Own Vehicle",
+        "avg_fuel_cost_per_km": 6,
+        "reliability": "medium",
+        "note": "Heavy traffic during peak hours"
+      }
+    ],
+    "peak_traffic_hours": "8am-10am, 6pm-9pm",
+    "avg_commute_speed_peak_kmph": 15,
+    "avg_commute_speed_offpeak_kmph": 35
+  },
+  {
+    "city": "Pune",
+    "modes": [
+      {
+        "mode": "Metro",
+        "lines": ["Line 1 (Pimpri-Swargate)", "Line 2 (Vanaz-Ramwadi)"],
+        "avg_cost_per_km": 2.5,
+        "reliability": "high",
+        "coverage": "Central and West Pune"
+      },
+      {
+        "mode": "PMPML Bus",
+        "avg_cost_per_km": 1.0,
+        "reliability": "medium",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Auto Rickshaw",
+        "avg_cost_per_km": 14,
+        "reliability": "high",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Cab (Ola/Uber)",
+        "avg_cost_per_km": 11,
+        "reliability": "high",
+        "coverage": "Citywide"
+      }
+    ],
+    "peak_traffic_hours": "8am-10am, 6pm-8pm",
+    "avg_commute_speed_peak_kmph": 18,
+    "avg_commute_speed_offpeak_kmph": 38
+  },
+  {
+    "city": "Hyderabad",
+    "modes": [
+      {
+        "mode": "Metro",
+        "lines": ["Red Line", "Blue Line", "Green Line"],
+        "avg_cost_per_km": 2.5,
+        "reliability": "high",
+        "coverage": "Central, North and West Hyderabad"
+      },
+      {
+        "mode": "TSRTC Bus",
+        "avg_cost_per_km": 0.8,
+        "reliability": "medium",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Auto Rickshaw",
+        "avg_cost_per_km": 13,
+        "reliability": "high",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Cab (Ola/Uber)",
+        "avg_cost_per_km": 10,
+        "reliability": "high",
+        "coverage": "Citywide"
+      }
+    ],
+    "peak_traffic_hours": "8:30am-10:30am, 6pm-9pm",
+    "avg_commute_speed_peak_kmph": 20,
+    "avg_commute_speed_offpeak_kmph": 40
+  },
+  {
+    "city": "Delhi",
+    "modes": [
+      {
+        "mode": "Delhi Metro",
+        "lines": ["Red", "Yellow", "Blue", "Green", "Violet", "Orange", "Pink", "Magenta", "Grey"],
+        "avg_cost_per_km": 2.0,
+        "reliability": "very high",
+        "coverage": "Extensive - most of Delhi and NCR"
+      },
+      {
+        "mode": "DTC Bus",
+        "avg_cost_per_km": 0.7,
+        "reliability": "medium",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Auto Rickshaw",
+        "avg_cost_per_km": 12,
+        "reliability": "high",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Cab (Ola/Uber)",
+        "avg_cost_per_km": 10,
+        "reliability": "high",
+        "coverage": "Citywide"
+      }
+    ],
+    "peak_traffic_hours": "8am-11am, 5pm-9pm",
+    "avg_commute_speed_peak_kmph": 12,
+    "avg_commute_speed_offpeak_kmph": 30
+  },
+  {
+    "city": "Mumbai",
+    "modes": [
+      {
+        "mode": "Local Train",
+        "lines": ["Western", "Central", "Harbour"],
+        "avg_cost_per_km": 0.5,
+        "reliability": "very high",
+        "coverage": "Along railway corridors"
+      },
+      {
+        "mode": "Metro",
+        "lines": ["Line 1 (Versova-Ghatkopar)", "Line 2A", "Line 7"],
+        "avg_cost_per_km": 2.5,
+        "reliability": "high",
+        "coverage": "Western suburbs"
+      },
+      {
+        "mode": "BEST Bus",
+        "avg_cost_per_km": 0.8,
+        "reliability": "medium",
+        "coverage": "Citywide"
+      },
+      {
+        "mode": "Cab (Ola/Uber)",
+        "avg_cost_per_km": 14,
+        "reliability": "high",
+        "coverage": "Citywide"
+      }
+    ],
+    "peak_traffic_hours": "7am-11am, 5pm-10pm",
+    "avg_commute_speed_peak_kmph": 10,
+    "avg_commute_speed_offpeak_kmph": 25
+  }
+]
